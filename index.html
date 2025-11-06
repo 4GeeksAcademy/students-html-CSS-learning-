@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Guide for Students</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Complete CSS Guide for Students</h1>
+        <p>Learn how every CSS property and rule works with visual examples</p>
+    </header>
+
+    <main>
+        <!-- CSS Selectors Section -->
+        <section id="selectors">
+            <h2>1. CSS Selectors</h2>
+            <p>Selectors define which HTML elements will have styles applied.</p>
+            
+            <div class="example-container">
+                <div class="example">
+                    <h3>Element Selector</h3>
+                    <p>This paragraph has styles applied with element selector "p"</p>
+                    <div class="code">
+                        p { color: blue; }
+                    </div>
+                </div>
+                
+                <div class="example">
+                    <h3>Class Selector</h3>
+                    <p class="special">This paragraph has the "special" class</p>
+                    <div class="code">
+                        .special { color: red; }
+                    </div>
+                </div>
+                
+                <div class="example">
+                    <h3>ID Selector</h3>
+                    <p id="unique">This paragraph has the "unique" ID</p>
+                    <div class="code">
+                        #unique { color: green; }
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Box Model Section -->
+        <section id="box-model">
+            <h2>2. Box Model</h2>
+            <p>All HTML elements are boxes with: content, padding, border and margin.</p>
+            
+            <div class="box-model-example">
+                <div class="box">
+                    Content
+                </div>
+            </div>
+            
+            <div class="code">
+                .box {
+                  width: 200px;
+                  height: 100px;
+                  padding: 20px;
+                  border: 5px solid #ff5722;
+                  margin: 15px;
+                  background-color: #ffccbc;
+                }
+            </div>
+        </section>
+
+        <!-- Colors and Backgrounds Section -->
+        <section id="colors-backgrounds">
+            <h2>3. Colors and Backgrounds</h2>
+            <p>CSS offers multiple ways to define colors and backgrounds.</p>
+            
+            <div class="colors-example">
+                <div class="color-box color1">Solid Color</div>
+                <div class="color-box color2">Gradient</div>
+                <div class="color-box color3">Pattern</div>
+            </div>
+            
+            <div class="code">
+                .color1 { background-color: #ff5252; }
+                .color2 { background: linear-gradient(to right, #ff5252, #ffeb3b); }
+                .color3 { background-color: #4caf50; }
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section id="typography">
+            <h2>4. Typography Properties</h2>
+            <p>Control the appearance of text.</p>
+            
+            <div class="typography-example">
+                <p class="font1">This is Arial font (sans-serif)</p>
+                <p class="font2">This is Georgia font (serif)</p>
+                <p class="font3">This is Courier font (monospace)</p>
+                <p class="text-props">Text with multiple properties applied</p>
+            </div>
+            
+            <div class="code">
+                .font1 { font-family: Arial, sans-serif; }
+                .font2 { font-family: Georgia, serif; }
+                .font3 { font-family: 'Courier New', monospace; }
+                .text-props {
+                  font-size: 1.2rem;
+                  font-weight: bold;
+                  text-align: center;
+                  text-transform: uppercase;
+                  line-height: 1.5;
+                }
+            </div>
+        </section>
+
+        <!-- Display and Position Section -->
+        <section id="display-position">
+            <h2>5. Display and Position</h2>
+            <p>Control how elements are displayed and positioned.</p>
+            
+            <h3>Display Property</h3>
+            <div class="display-example">
+                <div class="display-block">Block Element</div>
+                <span class="display-inline">Inline Element</span>
+                <span class="display-inline">Another Inline Element</span>
+                <div class="display-inline-block">Inline-Block Element</div>
+            </div>
+            
+            <h3>Position Property</h3>
+            <div class="position-example">
+                <div class="position-static">Static (default)</div>
+                <div class="position-relative">Relative (offset)</div>
+                <div class="position-absolute">Absolute (in corner)</div>
+                <div class="position-fixed">Fixed (on screen)</div>
+            </div>
+            
+            <div class="code">
+                .display-block { display: block; }
+                .display-inline { display: inline; }
+                .display-inline-block { display: inline-block; }
+                
+                .position-relative { position: relative; top: 10px; left: 20px; }
+                .position-absolute { position: absolute; top: 0; right: 0; }
+                .position-fixed { position: fixed; bottom: 20px; right: 20px; }
+            </div>
+        </section>
+
+        <!-- Flexbox Section -->
+        <section id="flexbox">
+            <h2>6. Flexbox</h2>
+            <p>A one-dimensional layout model for designing flexible interfaces.</p>
+            
+            <div class="flexbox-example">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+                <div class="flex-item">4</div>
+            </div>
+            
+            <div class="code">
+                .flexbox-example {
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  gap: 10px;
+                }
+                .flex-item {
+                  flex: 1;
+                  text-align: center;
+                  padding: 20px;
+                  background: #2196F3;
+                  color: white;
+                }
+            </div>
+        </section>
+
+        <!-- Grid Section -->
+        <section id="grid">
+            <h2>7. CSS Grid</h2>
+            <p>A two-dimensional layout system for designing complex interfaces.</p>
+            
+            <div class="grid-example">
+                <div class="grid-item header">Header</div>
+                <div class="grid-item sidebar">Sidebar</div>
+                <div class="grid-item content">Main Content</div>
+                <div class="grid-item footer">Footer</div>
+            </div>
+            
+            <div class="code">
+                .grid-example {
+                  display: grid;
+                  grid-template-columns: 1fr 3fr;
+                  grid-template-rows: auto 1fr auto;
+                  gap: 10px;
+                  grid-template-areas:
+                    "header header"
+                    "sidebar content"
+                    "footer footer";
+                }
+            </div>
+        </section>
+
+        <!-- Transitions and Animations Section -->
+        <section id="animations">
+            <h2>8. Transitions and Animations</h2>
+            <p>Add interactivity and movement to elements.</p>
+            
+            <div class="animation-example">
+                <div class="transition-box">Hover over me</div>
+                <div class="animation-box">Infinite animation</div>
+            </div>
+            
+            <div class="code">
+                .transition-box {
+                  transition: all 0.3s ease;
+                }
+                .transition-box:hover {
+                  transform: scale(1.1);
+                  background-color: #ff9800;
+                }
+                
+                .animation-box {
+                  animation: pulse 2s infinite;
+                }
+                @keyframes pulse {
+                  0% { transform: scale(1); }
+                  50% { transform: scale(1.1); }
+                  100% { transform: scale(1); }
+                }
+            </div>
+        </section>
+
+        <!-- Responsive Design Section -->
+        <section id="responsive">
+            <h2>9. Responsive Design</h2>
+            <p>Adapt the interface to different screen sizes.</p>
+            
+            <div class="responsive-example">
+                <div class="responsive-item">Element 1</div>
+                <div class="responsive-item">Element 2</div>
+                <div class="responsive-item">Element 3</div>
+            </div>
+            
+            <div class="code">
+                .responsive-item {
+                  width: 100%;
+                  padding: 20px;
+                }
+                
+                @media (min-width: 768px) {
+                  .responsive-item {
+                    width: 50%;
+                    float: left;
+                  }
+                }
+                
+                @media (min-width: 1024px) {
+                  .responsive-item {
+                    width: 33.33%;
+                  }
+                }
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CSS Guide for Students - &copy; 2023</p>
+    </footer>
+</body>
+</html>
